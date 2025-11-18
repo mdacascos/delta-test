@@ -1,0 +1,100 @@
+   *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            height: 100vh;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            display: block;
+        }
+        thead, tbody{
+               width: 100%;
+            display: block;
+        }
+       
+        .b-blue{
+            background-color: #EDF8FF;
+        }
+        .b-green{
+            background-color: #ECF7E7;
+        }
+        .b-red{
+            background-color: #FEE6E6;
+        }
+        .b-gray{
+            background-color: #F5F5F5;
+        }
+        .t-green{
+            color: #548D2C;
+        }
+        .t-red{
+            color: #FE2826;
+        }
+
+        tr{cursor: pointer;  }
+        tr:not(.graph){
+            display: flex;
+        }
+        tr th:first-child, tr:not(.graph) td:first-child{
+           width: 100%;
+           min-width: 150px;
+           
+            
+        }
+       tr:not(.graph) td, th{
+            width: 100%;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        td, th{
+            padding: 15px;
+             background-color: #F5F5F5;
+        }
+        th{
+            font-weight: 400    ;
+        }
+        td{
+            text-align: center;
+        }
+        .picked-tr {
+            outline: 1px solid #000;
+            outline-offset: -1px;
+            
+        }
+
+        .graph {
+            transition: all 0.35s ease;
+            opacity: 0;
+            height: 0;
+            width: 100%;
+            display: block;
+            overflow: hidden;
+        }
+
+        .graph td{
+            width: 100%;
+            display: block;
+        }
+        #container{
+            display: block;
+            width: 100%;
+        }
+        .graph.open {
+            opacity: 1;
+            height: auto;
+        }
+
+        @media (max-width: 768px){
+            .container{
+                overflow-x: auto;
+            }
+        }
